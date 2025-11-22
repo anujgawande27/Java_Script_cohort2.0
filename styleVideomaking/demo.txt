@@ -1,0 +1,4 @@
+types of CSS :- 
+    1. Inline CSS --> high 
+    2. Internal CSS --> low as compare to inline
+    3. External CSS --> low priority

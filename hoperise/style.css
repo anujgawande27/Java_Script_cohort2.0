@@ -1,0 +1,51 @@
+@font-face {
+  font-family: hope;
+  src: url(./Ravence\ demo.otf);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgb(255, 255, 237), rgb(250, 250, 202), rgb(255, 255, 175));
+}
+main header {
+  width: 100%;
+}
+main header nav {
+  width: 100%;
+  padding: 2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main header nav a {
+  text-decoration: none;
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: 500;
+  margin: 0 0.1rem;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+main header nav .nav-part2 a {
+  margin: 0 0.9rem;
+}
+main header nav .nav-part3 a {
+  border: 1px solid rgba(0, 0, 0, 0.551);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+}
+main section {
+  width: 100%;
+}/*# sourceMappingURL=style.css.map */
